@@ -23,6 +23,8 @@ Job_Requirements_Analyzer/
 
 ## Quick Start
 
+0. **Just start a chat**:
+   - Open this folder in **Google Antigravity** and simply say **"Hi"** (or *"I'm a student, help me get started"*). Antigravity will ask a few quick questions, fill in your `student-profile.md`, and guide you from there.
 1. **Create a role folder** (or use `roles/embedded-engineer/`):
    - Ask Antigravity: *"Create a job role folder for firmware-engineer"*
 2. **Add job postings**:
