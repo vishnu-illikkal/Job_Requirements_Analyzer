@@ -18,8 +18,8 @@ Translates `roles/<role>/analysis/market-overview.md` into a practical, phased s
 
 2. **Check for personalization (`student-profile.md`)**:
    - Read `student-profile.md` at the workspace root.
-   - If the user has filled it out (not just HTML comments), tailor the roadmap to skip or fast-track what they already know and highlight their specific **Skill Gaps**.
-   - If `student-profile.md` is blank/template-only, build a general roadmap assuming a motivated undergraduate/entry-level learner.
+   - If `student-profile.md` is blank/template-only (only HTML comments), **ask the user a few quick questions first** (current level, languages known, hardware/tools/frameworks, projects built, target timeline & role level), write their answers into `student-profile.md`, and then continue.
+   - Tailor the roadmap to skip or fast-track what they already know and highlight their specific **Skill Gaps** and **What to Improve**.
 
 3. **Design `roles/<role>/study-roadmap.md`**:
    Include these sections:

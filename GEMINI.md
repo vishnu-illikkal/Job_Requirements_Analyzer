@@ -21,4 +21,5 @@ This workspace is an **Antigravity-native** system for collecting, normalizing, 
 3. **Keep raw and parsed separate**: Never edit files in `raw-posts/` when normalizing; always write structured output to `parsed/<company-slug>.md`.
 4. **Ignore HR boilerplate**: When parsing job posts, strip EEO statements, benefits fluff, and generic company marketing so analysis reflects real technical and engineering expectations.
 5. **Large batches**: If a role has 10 or more unparsed files in `raw-posts/`, prefer running `workflows/batch_analyze.py` with `run_workflow` to parse them in parallel.
+6. **Student-first onboarding**: If `student-profile.md` is still blank/template-only when a user asks what to study or which jobs fit them, ask them a few quick questions first (current level, languages, tools/hardware, projects built, target role/timeline), save their answers to `student-profile.md`, and then run the gap analysis and roadmap.
 
